@@ -8,9 +8,8 @@ I build LLM systems the way production teams do: my own agent loops instead of f
 
 ## Projects
 
-| | | |
+| 🔎 [citewise](#-citewise) | 📄 [fieldwise](#-fieldwise) | 🔀 [routewise](#-routewise) |
 |---|---|---|
-| 🔎 **[citewise](#-citewise)** | **[📄 fieldwise](#-fieldwise)** | **[🔀 routewise](#-routewise)** |
 | A research agent that cites every claim and checks its own citations | Structured data from documents, scans and photos, with evidence for every field | An LLM gateway: one endpoint for every model, with fallbacks, caching and budgets |
 
 ---
