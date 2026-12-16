@@ -84,7 +84,7 @@ An OpenAI-compatible gateway in front of Gemini, OpenAI, Claude and local models
 
 ### 🛠️ What I work with
 
-**Languages:** Python · C++
-**LLM systems:** tool calling, RAG, embeddings, structured extraction, LLM-as-judge evals, LLM gateways · Gemini, Claude and OpenAI APIs
-**Documents:** OCR, vision models, PDF rendering
+**Languages:** Python · C++\
+**LLM systems:** tool calling, RAG, embeddings, structured extraction, LLM-as-judge evals, LLM gateways · Gemini, Claude and OpenAI APIs\
+**Documents:** OCR, vision models, PDF rendering\
 **Backend & delivery:** FastAPI · SQLite · Docker · GitHub Actions · pytest
